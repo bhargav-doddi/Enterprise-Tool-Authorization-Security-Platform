@@ -1,0 +1,66 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+.venv/
+venv/
+ENV/
+.pytest_cache/
+.coverage
+htmlcov/
+*.db
+*.sqlite
+*.sqlite3
+
+# Node / Frontend
+frontend/node_modules/
+frontend/dist/
+frontend/.vite/
+npm-debug.log*
+
+# Environment & Secrets
+.env
+.env.local
+.env.*.local
+
+# Reports & Generated Outputs
+security_reports/*.pdf
+security_reports/*.csv
+!security_reports/.gitkeep
+
+# IDE / OS
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
+
+# Isolated E2E Browser Testing
+e2e/node_modules/
+e2e/.browsers/
+e2e/.tmp/
+e2e/test-results/
+e2e/playwright-report/
+# Temporary documentation/test files
+docsync_pytest_tmp/
+
+# Keep E2E screenshots private until reviewed
+e2e/screenshots/
+# Additional environment and secret protection
+.env.*
+!.env.example
+
+# Private keys and credential stores
+*.pem
+*.key
+*.p12
+*.pfx
+*.jks
+*.keystore
+
+# Logs, backups and temporary files
+*.log
+*.bak
+*.old
+*.tmp
